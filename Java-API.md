@@ -37,4 +37,4 @@ public void onInit(FENRegistries registries) {
     registries.registerOrePiece("tin", new Color("E6FFF2"));
 }
 ```
-For more examples check out the [build-in modules](../tree/master/src/main/java/wraith/fabricaeexnihilo/compatibility/)
+For more examples check out the [build-in modules](https://github.com/LordDeatHunter/FabricaeExNihilo/tree/master/src/main/java/wraith/fabricaeexnihilo/compatibility)
