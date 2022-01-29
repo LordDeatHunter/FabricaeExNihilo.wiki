@@ -36,3 +36,5 @@ Fluids can be specified as a simple id or with extra data
   "nbt": {"temperature": 100}  // Nbt in json format, optional
 }
 ```
+# Barrel State
+TODO: Write this down.
