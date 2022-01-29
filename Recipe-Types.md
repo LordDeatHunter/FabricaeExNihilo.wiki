@@ -82,7 +82,7 @@ These recipes a multi-purpose barrel recipes for when a player uses an item on a
       0.5,                              
       0.5                               
     ]                                  
-  }                                    
+  },                                   
   "delay": 100,                        // The amount of ticks before the recipe is done, optional
   "toSpawn": {                         // An entity stack that will be spawned one the recipe is done, optional
     "type": "minecraft:wolf"
