@@ -42,3 +42,6 @@ TODO: Write this down.
 
 # Entity Stack
 TODO: Write this down.
+
+# Loot Entry
+TODO: Write this down.
