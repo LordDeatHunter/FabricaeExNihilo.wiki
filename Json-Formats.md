@@ -93,7 +93,7 @@ The most complicated state.
     "count: 0
   },
   "countdown": 10,               // Countdown until the alchemy is done. Decremented by the efficiency level of the barrel + 1
-  "byproduct": {                 // A loot entry that will be spawned    
+  "byproduct": {                 // A loot entry that will be spawned, optional
     "stack": "minecraft:air",
     "chances": []
   }
