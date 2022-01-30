@@ -38,7 +38,67 @@ Fluids can be specified as a simple id or with extra data
 ```
 
 # Barrel State
-TODO: Write this down.
+Barrels can be in one of five different types of states: `empty`, `fluid`, `item`, `alchemy` and `compost`. They all have different nbt data.
+
+## Empty
+The empty state is the simplest. It doesn't contain any additional info.
+```json5
+{
+  "id": "empty"
+}
+```
+## Item
+The item state is also quite simple. It only stores a single item stack.
+```json5
+{
+  "id": "item",
+  "stack": "minecraft:compass" // Extended stacks also supported
+}
+```
+## Fluid
+The fluid state is a bit more complicated. It stores a fluid variant and the amount of fluid.
+```json5
+{
+  "id": "fluid",
+  "fluid": "minecraft:water", // Any fluid variant, can include nbt
+  "amount": 81000             // Amount of fluid, 81000 == bucket
+}
+```
+## Compost
+The compost state has a lot of properties: The eventual result, how full it it, how far it is done composting and the color.
+```json5
+{
+  "id": "compost",
+  "result": "minecraft:dirt", // The eventual result as an item stack
+  "amount": 0.5,              // The amount of fill, out of 1
+  "progress": 0,              // The progress of conversion, out of 1
+  "color": "AABBCC"           // Color
+}
+```
+## Alchemy
+The most complicated state. 
+```json5
+{
+  "id": "alchemy",
+  "before": {                     // The barrel state before this one, used in rendering
+    "id": "item",
+    "stack": "minecraft:compass"
+  },
+  "after": {                     // The barrel state this barrel will be in after the alchemy is done.
+    "id": "item",
+    "stack": "minecraft:clock"
+  },
+  "toSpawn": {                   // An entity stack that will be spawned on top of the barrel
+    "type": "minecraft:pig",
+    "count: 0
+  },
+  "countdown": 10,               // Countdown until the alchemy is done. Decremented by the efficiency level of the barrel + 1
+  "byproduct": {                 // A loot entry that will be spawned    
+    "stack": "minecraft:air",
+    "chances": []
+  }
+}
+``` 
 
 # Entity Stack
 TODO: Write this down.
