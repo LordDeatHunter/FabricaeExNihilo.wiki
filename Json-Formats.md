@@ -90,7 +90,7 @@ The most complicated state.
   },
   "toSpawn": {                   // An entity stack that will be spawned on top of the barrel
     "type": "minecraft:pig",
-    "count: 0
+    "count": 0
   },
   "countdown": 10,               // Countdown until the alchemy is done. Decremented by the efficiency level of the barrel + 1
   "byproduct": {                 // A loot entry that will be spawned, optional
@@ -104,4 +104,15 @@ The most complicated state.
 TODO: Write this down.
 
 # Loot Entry
-TODO: Write this down.
+Loot entries consist of an item stack and a list of chances. They are used in a few types of 
+recipes.
+```json5
+{
+  "stack": "minecraft:apple",
+  "chances": [
+    1.0,
+    0.5,
+    0.25
+  ]
+}
+````

@@ -1,5 +1,5 @@
 # Intro
-FEN provides multiple recipe types for it's different mechanics. They are documented here so that you don't have to dig trough our code to find info about them. 
+FEN provides multiple recipe types for its different mechanics. They are documented here so that you don't have to dig trough our code to find info about them. 
 
 If you use these in your mod and don't have a hard dependency on FEN it's recommended to use resource conditions from fapi to disable your recipe when FEN is missing.
 
@@ -30,7 +30,8 @@ These recipes trigger when a fluid is in the barrel and an other one is on top.
 ```
 
 ## Fluid Transformation
-These recipe trigger when a barrel with fluid in it is on top of a specific block. For example water on mycelium turns into witchwater.
+These recipes trigger when a barrel with fluid in it is on top of a specific block. For example 
+water on mycelium turns into witchwater.
 ```json5
 {
   "type": "fabricaeexnihilo:fluid_transformation",
@@ -69,7 +70,7 @@ Leaking recipes allow barrels that have a fluid in them and a block is nearby.
 ```
 
 ## Barrel Alchemy
-These recipes a multi-purpose barrel recipes for when a player uses an item on a barrel.
+These recipes a multipurpose barrel recipes for when a player uses an item on a barrel.
 ```json5
 {
   "type": "fabricaeexnihilo:alchemy",
@@ -93,3 +94,6 @@ These recipes a multi-purpose barrel recipes for when a player uses an item on a
   }
 }
 ```
+
+TODO: Crucible, Crucible heat source, Witchwater world interaction, Witchwater entity 
+interaction, hammering, crooking sieveing
